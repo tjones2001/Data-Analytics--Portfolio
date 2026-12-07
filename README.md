@@ -17,7 +17,21 @@ Historical championship winners and geographic tournament analysis using Power B
 
 [View Power BI Project](Power-BI-Projects/README.md)
 
-### Tableau Projects
+
+### Tableau
+
+**Airbnb Pricing & Revenue Analysis**
+- Rental pricing and property characteristics
+- Geographic pricing analysis by ZIP code
+- Revenue trends and listing distribution
+
+**Global Retail Sales & Revenue Analysis**
+- Product sales and retailer performance
+- Global geographic revenue distribution
+- Historical revenue and sales trends
+
+[View Tableau Projects](./Tableau-Projects)
+
 
 ### Excel Projects
 
