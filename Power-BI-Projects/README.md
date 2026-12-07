@@ -1,20 +1,54 @@
 # Power BI Projects
 
-## Overview
+Welcome to my Power BI portfolio, showcasing my skills in data extraction, data transformation, geographic analysis, and business intelligence reporting.
 
-This section showcases my Microsoft Power BI projects, demonstrating my ability to transform raw data into meaningful business insights through interactive dashboards, data visualization, and business intelligence reporting.
+---
 
-## Technical Skills Demonstrated
+## Project 1: UEFA European Championship Analysis
+
+### Project Overview
+
+This project analyzes historical UEFA European Championship winners and tournament locations using Microsoft Power BI. The project incorporates multiple visualizations and geographic maps to explore historical championship results and geographical patterns.
+
+### Project Objectives
+
+- Analyze historical European Championship winners.
+- Visualize the countries associated with championship victories.
+- Explore geographical tournament locations.
+- Present historical sports data through multiple visualizations.
+
+### Tools and Technical Skills
 
 - Microsoft Power BI
 - Power Query
-- DAX (Data Analysis Expressions)
+- Web Data Extraction
 - Data Cleaning and Transformation
-- Data Modeling
-- Interactive Dashboard Development
-- KPI Reporting
-- Business Intelligence
-- Data-Driven Decision-Making
+- Geographic Mapping
+- Data Visualization
+- Interactive Report Development
 
-## Featured Projects
+### Data Preparation
+
+- Extracted historical championship data directly from Wikipedia.
+- Promoted column headers.
+- Modified data types.
+- Removed unnecessary columns.
+- Renamed columns for clarity.
+- Filtered irrelevant rows.
+- Cleaned and standardized data values.
+
+### Original Data Source
+
+[Wikipedia - UEFA European Championship](https://en.wikipedia.org/wiki/UEFA_European_Championship)
+
+### Power BI Project Files
+
+- [Download Power BI Report - Version 1](Power%20BI%20Project%20%281%29.pbix)
+- [Download Power BI Report - Version 2](power%20BI%20euro%20cup.pbix)
+
+Both reports explore the UEFA European Championship using different geographic visualizations.
+
+### Skills Demonstrated
+
+This project demonstrates my ability to extract data from online sources, prepare and transform datasets, and communicate analytical information through geographic maps and visual reports.
 
