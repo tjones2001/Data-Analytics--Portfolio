@@ -30,7 +30,13 @@ Historical championship winners and geographic tournament analysis using Power B
 - Global geographic revenue distribution
 - Historical revenue and sales trends
 
-[View Tableau Projects](./Tableau-Projects)
+**Retail Sales & Profitability Analysis**
+- Geographic sales and profitability analysis
+- Product category and subcategory performance
+- Monthly sales trends and profit analysis
+
+[View All Tableau Projects](./Tableau-Projects)
+
 
 
 ### Excel Projects
