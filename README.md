@@ -7,6 +7,19 @@ I am an aspiring Data Analyst and Business Intelligence professional with a Mast
 As a former NCAA Division I student-athlete and team captain, I bring leadership, discipline, teamwork, critical thinking, and problem-solving skills to the field of data analytics.
 
 I am passionate about transforming complex datasets into meaningful insights that support strategic business decisions and improve organizational performance.
+## Featured Projects
+
+### Microsoft Power BI
+
+**UEFA European Championship Analysis**
+
+Historical championship winners and geographic tournament analysis using Power BI, Power Query, web data extraction, and interactive map visualizations.
+
+[View Power BI Project](Power-BI-Projects/README.md)
+
+### Tableau Projects
+
+### Excel Projects
 
 ## Technical Skills
 
