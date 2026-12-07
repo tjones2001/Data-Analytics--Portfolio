@@ -68,6 +68,49 @@ Analyze global retail sales performance across product categories, retailer type
 
 ---
 
+## Project 3: Retail Sales & Profitability Analysis
+
+### Project Objective
+
+Develop a Tableau dashboard to evaluate retail sales performance, product profitability, geographic performance, and historical sales trends across multiple product categories.
+
+### Dashboard Preview
+
+![Retail Sales and Profitability Dashboard](Retail%20sales%20and%20Profitability%20dashboard.jpeg)
+
+### Analysis Performed
+
+- Geographic sales and profitability analysis across U.S. states
+- Sales performance by product category and subcategory
+- Monthly sales trends from 2023 through 2026
+- Year-over-year sales comparisons
+- Identification of profitable and unprofitable products
+- Furniture, office supplies, and technology sales analysis
+
+### Key Findings
+
+- Sales and profitability vary across geographic markets.
+- High sales revenue does not always result in high profitability.
+- Product categories demonstrate different seasonal sales patterns.
+- Certain products and geographic markets experience negative profits.
+
+### Business Applications
+
+- Identify opportunities to improve profitability.
+- Support product and inventory management decisions.
+- Evaluate regional business performance.
+- Identify seasonal sales patterns to support strategic planning.
+
+### View Full Dashboard
+
+[View Retail Sales & Profitability Dashboard (PDF)](Retail%20sales%20and%20profitability%20pdf.pdf)
+
+This project is available as a static dashboard and PDF report.
+
+---
+
+
+
 ## Technical Skills Demonstrated
 
 - Tableau
