@@ -52,3 +52,20 @@ Both reports explore the UEFA European Championship using different geographic v
 
 This project demonstrates my ability to extract data from online sources, prepare and transform datasets, and communicate analytical information through geographic maps and visual reports.
 
+
+---
+
+## Dashboard Visualizations
+
+### UEFA European Championship Winners
+
+This visualization presents historical European Championship winners by country.
+
+![Euro Cup Winners](Pie%20chart%20Euro%20cup%20winners%20.png)
+
+### Country and Region Geographic Analysis
+
+This map provides a geographical representation of UEFA European Championship data, allowing viewers to explore geographic patterns.
+
+![Country and Region Map](Country%20and%20Region%20Map.png)
+
