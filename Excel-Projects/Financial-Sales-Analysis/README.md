@@ -32,6 +32,11 @@ This project utilizes Microsoft Excel and Power BI to analyze financial sales pe
 ## Business Objective
 The objective of this project is to transform financial data into meaningful business insights that support strategic decision-making, revenue growth, and profitability evaluation.
 
+## Power BI Dashboard
+
+![Financial Sales Dashboard](Screenshot_8-12-2026_105232_.jpeg)
+
 ## Project Files
-- [Excel Financial Dataset](Financial_Sales_Data.xlsx)
-- [Power BI Dashboard (PDF)](Financial_PowerBI_Dashboard.pdf)
+
+- [Download Excel Financial Dataset](Financial%20Sample.xlsx)
+- [View Power BI Dashboard](Screenshot_8-12-2026_105232_.jpeg)
