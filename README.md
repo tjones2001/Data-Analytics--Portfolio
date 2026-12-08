@@ -55,6 +55,17 @@ Historical championship winners and geographic tournament analysis using Power B
 - KPI Reporting
 
 ## Featured Projects
+### Financial Sales & Profitability Analysis
+
+**Tools:** Microsoft Excel | Power BI
+
+Analyzed financial sales data to evaluate revenue trends, product profitability, and geographic performance across international markets.
+
+**Key Skills:** Financial Analysis, Business Intelligence, KPI Reporting, Data Visualization, and Dashboard Development.
+
+[View Full Project](Excel-Projects/Financial-Sales-Analysis/)
+
+![Financial Sales Dashboard](Excel-Projects/Financial-Sales-Analysis/Screenshot_8-12-2026_105232_.jpeg)
 
 ### Power BI Projects
 
