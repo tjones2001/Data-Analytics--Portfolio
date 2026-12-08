@@ -69,3 +69,12 @@ This map provides a geographical representation of UEFA European Championship da
 
 ![Country and Region Map](Country%20and%20Region%20Map.png)
 
+## Financial Sales & Profitability Analysis
+
+**Tools:** Microsoft Excel | Power BI
+
+Developed a financial performance dashboard to evaluate sales trends, product profitability, key performance indicators, and geographic performance across international markets.
+
+[View Full Project](../Excel-Projects/Financial-Sales-Analysis/)
+
+![Financial Sales Dashboard](../Excel-Projects/Financial-Sales-Analysis/Screenshot_8-12-2026_105232_.jpeg)
